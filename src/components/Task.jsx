@@ -24,7 +24,7 @@ const Task = () => {
   const [loading, setLoading] = useState(true);
 
   // Build dynamic backend URL
-  const URL = `http://localhost:8000/flights?fromm=${fromm}&to=${to}&date=${date}`;
+  const URL = `https://gaston-gleesome-kaylen.ngrok-free.dev/flights?fromm=${fromm}&to=${to}&date=${date}`;
 
   useEffect(() => {
     const fetchFlights = async () => {
